@@ -40,6 +40,7 @@
     "linkify-it": "^5.0.2",
     "picomatch": "^2.3.2",
     "ws": "^8.23.0",
-    "cross-spawn": "^7.1.0"
+    "cross-spawn": "^7.1.0",
+    "glob": "^14.0.6"
   }
 }
